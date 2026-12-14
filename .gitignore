@@ -1,0 +1,17 @@
+# Entornos virtuales y cache de Python
+venv/
+*venv/
+__pycache__/
+*.py[cod]
+
+# Compilacion de ROS 2 (colcon)
+build/
+install/
+log/
+
+# Modelos entrenados, grabaciones y datasets pesados
+*.bag
+*.db3
+*.mp4
+*.avi
+runs/

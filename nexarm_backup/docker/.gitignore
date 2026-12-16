@@ -1,0 +1,15 @@
+
+# ROS 2, Python y archivos temporales
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+build/
+install/
+log/
+.ros/
+*.pt
+*.onnx
+*.bag
+*.db3
+.DS_Store

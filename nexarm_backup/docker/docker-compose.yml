@@ -1,0 +1,17 @@
+services:
+  nexarm_station:
+    build: .
+    container_name: nexarm_ros2_pytorch
+    network_mode: host
+    ipc: host
+    privileged: true
+    environment:
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - ROS_DOMAIN_ID=10
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - /dev:/dev
+      - ./workspace:/workspace
+    stdin_open: true
+    tty: true
